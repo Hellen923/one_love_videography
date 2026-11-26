@@ -1,0 +1,123 @@
+═══════════════════════════════════════════════════════════════
+   ONE LOVE PHOTOGRAPHY - DEPLOY TO GITHUB & NETLIFY
+═══════════════════════════════════════════════════════════════
+
+📍 STEP 1: OPEN COMMAND PROMPT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Press: Windows Key + R
+Type: cmd
+Press: Enter
+
+Then navigate to your project folder:
+cd "C:\Users\THINKPAD\Desktop\One love Videograpy"
+
+
+📍 STEP 2: INITIALIZE GIT (Copy these commands one by one)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+git init
+
+git add .
+
+git commit -m "Initial commit - One Love Photography Website"
+
+git branch -M main
+
+
+📍 STEP 3: CREATE GITHUB REPOSITORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Go to: https://github.com/new
+
+2. Fill in:
+   - Repository name: one-love-photography
+   - Description: Professional photography website
+   - Choose: Public
+   - DON'T check "Initialize with README"
+
+3. Click: "Create repository"
+
+
+📍 STEP 4: CONNECT TO GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️  IMPORTANT: Replace YOUR-USERNAME with your actual GitHub username!
+
+git remote add origin https://github.com/YOUR-USERNAME/one-love-photography.git
+
+git push -u origin main
+
+(You may be asked to log in - use your GitHub credentials)
+
+
+📍 STEP 5: DEPLOY ON NETLIFY (Choose Option A OR B)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OPTION A: DRAG & DROP (Fastest - 1 Minute)
+─────────────────────────────────────────────
+1. Go to: https://app.netlify.com/drop
+
+2. Drag your entire project folder onto the page
+
+3. Done! Your site is live instantly!
+
+
+OPTION B: CONNECT GITHUB (Best - Auto-Updates)
+───────────────────────────────────────────────
+1. Go to: https://app.netlify.com
+
+2. Click: "Add new site" → "Import an existing project"
+
+3. Choose: GitHub
+
+4. Select: "one-love-photography" repository
+
+5. Settings:
+   - Build command: (leave empty)
+   - Publish directory: .
+
+6. Click: "Deploy site"
+
+7. Wait 1-2 minutes for deployment
+
+
+🎉 YOUR SITE IS NOW LIVE!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Netlify will give you a URL like:
+https://random-name-123456.netlify.app
+
+
+📝 TO CUSTOMIZE YOUR URL:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. In Netlify, click: "Site settings"
+2. Click: "Change site name"
+3. Enter: onelove-uganda (or your preferred name)
+4. New URL: https://onelove-uganda.netlify.app
+
+
+🔄 TO UPDATE YOUR SITE LATER:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Whenever you make changes:
+
+git add .
+git commit -m "Updated pricing"
+git push
+
+If using Option B (GitHub connection), your site updates automatically!
+
+
+⚡ QUICK DEPLOY SCRIPT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Instead of typing commands, you can double-click:
+👉 deploy.bat
+
+This will guide you through the deployment process!
+
+
+📚 NEED MORE HELP?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📖 Quick Start: See QUICK_START.md
+📖 Detailed Guide: See DEPLOYMENT_GUIDE.md
+✅ Checklist: See DEPLOYMENT_CHECKLIST.md
+
+
+═══════════════════════════════════════════════════════════════
+              🎉 GOOD LUCK WITH YOUR WEBSITE! 🎉
+═══════════════════════════════════════════════════════════════

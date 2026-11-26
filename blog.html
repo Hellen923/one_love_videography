@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photography Tips, News & Inspiration - One Love Blog">
+    <title>Blog - One Love Video & Photography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="landing.html" class="nav-brand">One Love</a>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="landing.html" class="nav-link">Home</a></li>
+                <li><a href="index.html" class="nav-link">About</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="booking.html" class="nav-link">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Blog</h1>
+            <p>Tips, inspiration, and stories from behind the lens</p>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-layout">
+                <div class="blog-main">
+                    <div class="blog-grid" id="blogGrid">
+                        <!-- Blog posts will be loaded by JavaScript -->
+                    </div>
+                </div>
+
+                <aside class="blog-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="#" data-category="all" class="active">All Posts</a></li>
+                            <li><a href="#" data-category="tips">Photography Tips</a></li>
+                            <li><a href="#" data-category="weddings">Weddings</a></li>
+                            <li><a href="#" data-category="behind-scenes">Behind the Scenes</a></li>
+                            <li><a href="#" data-category="equipment">Equipment Reviews</a></li>
+                            <li><a href="#" data-category="client-stories">Client Stories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Recent Posts</h3>
+                        <ul class="recent-posts">
+                            <li><a href="#">Top 10 Wedding Photography Poses</a></li>
+                            <li><a href="#">How to Choose Your Wedding Photographer</a></li>
+                            <li><a href="#">Best Lighting Tips for Portraits</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget cta-widget">
+                        <h3>Ready to Book?</h3>
+                        <p>Let's capture your special moments together</p>
+                        <a href="booking.html" class="btn btn-primary">Get Started</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 One Love Video & Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>
